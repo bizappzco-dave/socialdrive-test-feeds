@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>SocialDrive AI Test Feed — OG Image (Link to Landing Page)</title>
+    <link>https://socialdrive.ai</link>
+    <description>Test feed for Sociamonials integration — linking to pages with Open Graph tags</description>
+    <language>en-us</language>
+    <lastBuildDate>Fri, 01 May 2026 09:00:00 GMT</lastBuildDate>
+    <ttl>60</ttl>
+
+    <!-- Test Post 1: Link to OG Page -->
+    <item>
+      <title>Precision isn't practiced. It's perfected.</title>
+      <description><![CDATA[
+Where technique meets artistry, magic happens. ✂️
+
+#NoLabelDublin #PillarsOfHair #DublinBarber #MensGroomingIreland
+      ]]></description>
+      <link>https://images.unsplash.com/photo-1585747860715-2ba37e788b70</link>
+      <guid isPermaLink="false">socialdrive-test-201</guid>
+      <pubDate>Fri, 01 May 2026 13:00:00 GMT</pubDate>
+    </item>
+
+    <!-- Test Post 2: Link to OG Page -->
+    <item>
+      <title>The chair is where craft meets confidence.</title>
+      <description><![CDATA[
+Great hair doesn't happen by accident. It happens here. 💈
+
+#NoLabelDublin #BarberLife #MensHairDublin
+      ]]></description>
+      <link>https://images.unsplash.com/photo-1621605815971-fbc98d665033</link>
+      <guid isPermaLink="false">socialdrive-test-202</guid>
+      <pubDate>Fri, 01 May 2026 16:00:00 GMT</pubDate>
+    </item>
+
+    <!-- Test Post 3: Link to OG Page -->
+    <item>
+      <title>Excellence isn't a goal. It's the starting point.</title>
+      <description><![CDATA[
+The difference is in the details. Always. 🔥
+
+#NoLabelDublin #PillarsOfHair #PrecisionCutting
+      ]]></description>
+      <link>https://images.unsplash.com/photo-1503951914875-befbb649186f</link>
+      <guid isPermaLink="false">socialdrive-test-203</guid>
+      <pubDate>Sat, 02 May 2026 12:00:00 GMT</pubDate>
+    </item>
+
+  </channel>
+</rss>

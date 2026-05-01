@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>SocialDrive AI Test Feed — Enclosure Tag</title>
+    <link>https://socialdrive.ai</link>
+    <description>Test feed for Sociamonials integration — using &lt;enclosure&gt; tag for images</description>
+    <language>en-us</language>
+    <lastBuildDate>Fri, 01 May 2026 09:00:00 GMT</lastBuildDate>
+    <ttl>60</ttl>
+
+    <!-- Test Post 1: Enclosure Tag -->
+    <item>
+      <title>Precision isn't practiced. It's perfected. Every cut, every time.</title>
+      <description><![CDATA[
+Where technique meets artistry, magic happens.
+
+#NoLabelDublin #PillarsOfHair #DublinBarber #MensGroomingIreland
+      ]]></description>
+      <link>https://socialdrive.ai/test/post-001</link>
+      <guid isPermaLink="false">socialdrive-test-001</guid>
+      <pubDate>Fri, 01 May 2026 11:00:00 GMT</pubDate>
+      <enclosure url="https://images.unsplash.com/photo-1585747860715-2ba37e788b70?w=1080&h=1080&fit=crop" type="image/jpeg" length="0" />
+    </item>
+
+    <!-- Test Post 2: Enclosure Tag (Different Image) -->
+    <item>
+      <title>The chair is where craft meets confidence.</title>
+      <description><![CDATA[
+Great hair doesn't happen by accident. It happens here.
+
+#NoLabelDublin #BarberLife #MensHairDublin
+      ]]></description>
+      <link>https://socialdrive.ai/test/post-002</link>
+      <guid isPermaLink="false">socialdrive-test-002</guid>
+      <pubDate>Fri, 01 May 2026 14:00:00 GMT</pubDate>
+      <enclosure url="https://images.unsplash.com/photo-1621605815971-fbc98d665033?w=1080&h=1080&fit=crop" type="image/jpeg" length="0" />
+    </item>
+
+    <!-- Test Post 3: Enclosure Tag (Third Image) -->
+    <item>
+      <title>Excellence isn't a goal. It's the starting point.</title>
+      <description><![CDATA[
+The difference is in the details. Always.
+
+#NoLabelDublin #PillarsOfHair #PrecisionCutting
+      ]]></description>
+      <link>https://socialdrive.ai/test/post-003</link>
+      <guid isPermaLink="false">socialdrive-test-003</guid>
+      <pubDate>Sat, 02 May 2026 10:00:00 GMT</pubDate>
+      <enclosure url="https://images.unsplash.com/photo-1503951914875-befbb649186f?w=1080&h=1080&fit=crop" type="image/jpeg" length="0" />
+    </item>
+
+  </channel>
+</rss>

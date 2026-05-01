@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>SocialDrive AI Test Feed — Media:Content Tag</title>
+    <link>https://socialdrive.ai</link>
+    <description>Test feed for Sociamonials integration — using &lt;media:content&gt; tag for images</description>
+    <language>en-us</language>
+    <lastBuildDate>Fri, 01 May 2026 09:00:00 GMT</lastBuildDate>
+    <ttl>60</ttl>
+
+    <!-- Test Post 1: Media Content Tag -->
+    <item>
+      <title>Where technique meets artistry, magic happens.</title>
+      <description><![CDATA[
+Precision isn't practiced. It's perfected. Every cut, every time.
+
+#NoLabelDublin #PillarsOfHair #DublinBarber
+      ]]></description>
+      <link>https://socialdrive.ai/test/post-101</link>
+      <guid isPermaLink="false">socialdrive-test-101</guid>
+      <pubDate>Fri, 01 May 2026 12:00:00 GMT</pubDate>
+      <media:content url="https://images.unsplash.com/photo-1585747860715-2ba37e788b70?w=1080&h=1080&fit=crop" type="image/jpeg" medium="image" />
+      <media:thumbnail url="https://images.unsplash.com/photo-1585747860715-2ba37e788b70?w=300&h=300&fit=crop" />
+    </item>
+
+    <!-- Test Post 2: Media Content Tag (Different Image) -->
+    <item>
+      <title>Great hair doesn't happen by accident.</title>
+      <description><![CDATA[
+The chair is where craft meets confidence.
+
+#NoLabelDublin #BarberLife #MensHairDublin
+      ]]></description>
+      <link>https://socialdrive.ai/test/post-102</link>
+      <guid isPermaLink="false">socialdrive-test-102</guid>
+      <pubDate>Fri, 01 May 2026 15:00:00 GMT</pubDate>
+      <media:content url="https://images.unsplash.com/photo-1621605815971-fbc98d665033?w=1080&h=1080&fit=crop" type="image/jpeg" medium="image" />
+      <media:thumbnail url="https://images.unsplash.com/photo-1621605815971-fbc98d665033?w=300&h=300&fit=crop" />
+    </item>
+
+    <!-- Test Post 3: Media Content Tag (Third Image) -->
+    <item>
+      <title>The difference is in the details.</title>
+      <description><![CDATA[
+Excellence isn't a goal. It's the starting point.
+
+#NoLabelDublin #PillarsOfHair #PrecisionCutting
+      ]]></description>
+      <link>https://socialdrive.ai/test/post-103</link>
+      <guid isPermaLink="false">socialdrive-test-103</guid>
+      <pubDate>Sat, 02 May 2026 11:00:00 GMT</pubDate>
+      <media:content url="https://images.unsplash.com/photo-1503951914875-befbb649186f?w=1080&h=1080&fit=crop" type="image/jpeg" medium="image" />
+      <media:thumbnail url="https://images.unsplash.com/photo-1503951914875-befbb649186f?w=300&h=300&fit=crop" />
+    </item>
+
+  </channel>
+</rss>
